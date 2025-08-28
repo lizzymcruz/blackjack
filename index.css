@@ -1,0 +1,126 @@
+@font-face {
+        font-family: "Poker";
+        src: url(JQKAs-Wild.otf);
+    }
+
+body{
+    
+    background-image: url(table.png);
+    background-size: cover;
+    font-family: "Figtree", sans-serif;
+    font-size: 25px;
+}
+
+h1 {
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  color: goldenrod;
+  font-size: 70px;
+  font-family: Poker;
+  
+}
+
+button{
+    height: 50px;
+    width: 200px;
+    margin: 15px;
+    font-size: inherit;
+    border-radius: 10px;
+    border: none;
+    font-family: Poker;
+}
+
+#blackjack{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+#blackjack-wrapper{
+    box-sizing: border-box;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#title-div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#dealer-msg{
+    margin-top: 0;
+    margin-bottom: 50px;
+    font-weight: 500;
+    color: white;
+    letter-spacing: 1px;
+    font-size: 40px;
+}
+
+#card-div{
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    justify-content: space-between;
+}
+
+#first-card, #second-card{
+    background-image: url(gray_back.png);
+    background-size: cover;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    height: 300px;
+    width: 200px;
+}
+
+#third-card{
+    display: none;
+    background: white;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    height: 300px;
+    width: 200px;
+}
+
+
+#card-1-suite-1, #card-2-suite-1, #card-3-suite-1{
+    text-align: start;
+}
+
+#card-1-suite-2, #card-2-suite-2, #card-3-suite-2{
+    text-align: end;
+}
+
+#card-1, #card-2, #card-3{
+    text-align: center;
+    font-size: 50px;
+}
+
+
+#sum-card{
+    color: white;
+}
+
+
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: Poker;
+    font-size: 30px;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    height: 300px;
+    width: 200px;
+    margin: 0 20px;
+    border-radius: 20px;
+   
+}
